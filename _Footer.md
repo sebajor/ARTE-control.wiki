@@ -1,9 +1,9 @@
 **21 Noviembre 2022**
 Se mide con carga para debuggear fenómenos observados en espectrogramas anteriores (cambio de frecuencia de ciertas bandas). Se comienza con ploteo de raw data (antenas en tiempo real). 
 Se mide en la noche en condiciones usuales (con aire acondicionado).
-![espectrograma21NOVcarga](https://user-images.githubusercontent.com/83095776/2036119
+
 ![7Antenas](https://user-images.githubusercontent.com/83095776/203612610-b9721cda-a0cd-43da-83da-82b73c37331b.png)
-62-7e0b07f2-ab8f-43f1-8aba-49b938e3ebe6.png)
+![espectrograma21NOVcarga](https://user-images.githubusercontent.com/83095776/203611962-7e0b07f2-ab8f-43f1-8aba-49b938e3ebe6.png)
 
 
 **22 Noviembre 2022**
@@ -12,9 +12,9 @@ Se reajustan las conexiones, se vuelve a soldar amplificador de receptor princip
 
 Se deja midiendo con antena en la noche, se detiene medición repentinamente.
 
-![5Antenas_db](https://user-images.githubusercontent.c
+![5Antenas_db](https://user-images.githubusercontent.com/83095776/203612045-a6e50b4e-aec4-4e72-9704-8ab1c73d35e5.png)
 ![22](https://user-images.githubusercontent.com/83095776/203613262-dfacd57d-44fb-47ad-a31f-076a4fbf5574.png)
-om/83095776/203612045-a6e50b4e-aec4-4e72-9704-8ab1c73d35e5.png)
+
 
 **23 Noviembre 2022**
 
