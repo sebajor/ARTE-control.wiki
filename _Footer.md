@@ -11,7 +11,9 @@ Se mide en la noche en condiciones usuales (con aire acondicionado).
 
 **22 Noviembre 2022**
 Se reajustan las conexiones, se vuelve a soldar amplificador de receptor principal. Se miden espectros con carga y se aprecian 3 tonos en la tercera antena. Se soluciona recalibrando ADCs.
-![WhatsApp Image 2022-11-22 at 17 11 08](https://user-images.githubusercontent.com/83095776/203612730-fbbc4b45-b551-4c0d-8a61-65fe90a3f0ab.jpeg)
+
+<img src="https://user-images.githubusercontent.com/83095776/203612730-fbbc4b45-b551-4c0d-8a61-65fe90a3f0ab.jpeg" width=80% height=100%>
+<!--- ![WhatsApp Image 2022-11-22 at 17 11 08](https://user-images.githubusercontent.com/83095776/203612730-fbbc4b45-b551-4c0d-8a61-65fe90a3f0ab.jpeg) -->
 
 Se deja midiendo con antena en la noche, se detiene medición repentinamente.
 
