@@ -26,6 +26,8 @@ Se deja midiendo con antena en la noche, se detiene medición repentinamente.
 
 **23 Noviembre 2022**
 Se vuelve a medir para revisar que esté operando de manera similar a la noche y determinar posible causa de la detención repentina.
+
+
 <img src="https://user-images.githubusercontent.com/83095776/203613786-92f13aeb-a6de-4463-97c9-a17f224bf2e6.png" width=80% height=100%>
 <img src="https://user-images.githubusercontent.com/83095776/203613810-f673a7da-63ef-4e57-a7d7-a7faee65033c.png" width=80% height=100%>
 
