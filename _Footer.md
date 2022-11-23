@@ -15,8 +15,11 @@ Se reajustan las conexiones, se vuelve a soldar amplificador de receptor princip
 
 Se deja midiendo con antena en la noche, se detiene medición repentinamente.
 
-![5Antenas_db](https://user-images.githubusercontent.com/83095776/203612045-a6e50b4e-aec4-4e72-9704-8ab1c73d35e5.png)
-![22](https://user-images.githubusercontent.com/83095776/203613262-dfacd57d-44fb-47ad-a31f-076a4fbf5574.png)
+<img src="https://user-images.githubusercontent.com/83095776/203612045-a6e50b4e-aec4-4e72-9704-8ab1c73d35e5.png" width=80% height=100%>
+<img src="https://user-images.githubusercontent.com/83095776/203613262-dfacd57d-44fb-47ad-a31f-076a4fbf5574.png" width=80% height=100%>
+
+<!--- ![5Antenas_db](https://user-images.githubusercontent.com/83095776/203612045-a6e50b4e-aec4-4e72-9704-8ab1c73d35e5.png)
+![22](https://user-images.githubusercontent.com/83095776/203613262-dfacd57d-44fb-47ad-a31f-076a4fbf5574.png) -->
 
 
 **23 Noviembre 2022**
