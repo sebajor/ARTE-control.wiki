@@ -3,9 +3,10 @@ Se mide con carga para debuggear fenómenos observados en espectrogramas anterio
 Se mide en la noche en condiciones usuales (con aire acondicionado).
 
 <img src="https://user-images.githubusercontent.com/83095776/203612610-b9721cda-a0cd-43da-83da-82b73c37331b.png" width=80% height=100%>
+<img src="https://user-images.githubusercontent.com/83095776/203611962-7e0b07f2-ab8f-43f1-8aba-49b938e3ebe6.png" width=80% height=100%>
 
-<!--- ![7Antenna](https://user-images.githubusercontent.com/83095776/203612610-b9721cda-a0cd-43da-83da-82b73c37331b.png) -->
-![espectrograma21NOVcarga](https://user-images.githubusercontent.com/83095776/203611962-7e0b07f2-ab8f-43f1-8aba-49b938e3ebe6.png)
+<!--- ![7Antenna](https://user-images.githubusercontent.com/83095776/203612610-b9721cda-a0cd-43da-83da-82b73c37331b.png) 
+![espectrograma21NOVcarga](https://user-images.githubusercontent.com/83095776/203611962-7e0b07f2-ab8f-43f1-8aba-49b938e3ebe6.png) -->
 
 
 **22 Noviembre 2022**
