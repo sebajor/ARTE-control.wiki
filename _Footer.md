@@ -31,11 +31,6 @@ Se vuelve a medir para revisar que esté operando de manera similar a la noche y
 <img src="https://user-images.githubusercontent.com/83095776/203613786-92f13aeb-a6de-4463-97c9-a17f224bf2e6.png" width=80% height=100%>
 <img src="https://user-images.githubusercontent.com/83095776/203613810-f673a7da-63ef-4e57-a7d7-a7faee65033c.png" width=80% height=100%>
 
-<img src="https://user-images.githubusercontent.com/83095776/203613786-92f13aeb-a6de-4463-97c9-a17f224bf2e6.png" width=80% height=100%>
-<img src="https://user-images.githubusercontent.com/83095776/203613810-f673a7da-63ef-4e57-a7d7-a7faee65033c.png" width=80% height=100%>
-
-
-
 Se cambia cable coaxial de antena de referencia y entre receptor y roach.
 
 <img src="https://user-images.githubusercontent.com/83095776/203635683-de23d215-72d8-4b32-a6a3-f24958beb59a.png" width=80% height=100%>
