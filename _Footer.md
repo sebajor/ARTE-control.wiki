@@ -39,3 +39,4 @@ Se vuelve a medir para revisar que esté operando de manera similar a la noche y
 Se cambia cable coaxial de antena de referencia y entre receptor y roach.
 
 <img src="https://user-images.githubusercontent.com/83095776/203635683-de23d215-72d8-4b32-a6a3-f24958beb59a.png" width=80% height=100%>
+<img src="https://user-images.githubusercontent.com/83095776/203793836-6ba35dc4-cd99-441a-a423-93492a6ccacc.png" width=80% height=100%>
