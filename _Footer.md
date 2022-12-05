@@ -40,3 +40,9 @@ Se cambia cable coaxial de antena de referencia y entre receptor y roach.
 **24 Noviembre 2022**
 Midiendo con antena apuntando al cenit se detectan sweeps.
 <img src="https://user-images.githubusercontent.com/83095776/203865281-bccd2477-911b-4b31-bbf0-7ed62cc28ac3.png" width=80% height=100%>
+
+
+**02 Diciembre 2022**
+Se determinó que el aire acondicionado genera RFI. En mediciones sin AC, se obtuvieron espectrogramas limpios.
+
+<img src="https://user-images.githubusercontent.com/83095776/205639311-15b2604e-4fd7-4853-85b4-245d04e51a18.png" width=80% height=100%>
